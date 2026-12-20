@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Debrief</title><link>https://raw.githubusercontent.com/hsnvrsln/debrief-releases/main/appcast.xml</link><description>Debrief for macOS</description><item><title>Debrief 0.1.2</title><sparkle:version>7</sparkle:version><sparkle:shortVersionString>0.1.2</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/hsnvrsln/debrief-releases/releases/download/v0.1.2-7/Debrief-0.1.2.dmg" length="153736924" type="application/octet-stream" sparkle:edSignature="03ewoFCVXcPPgHsIM2wGQPCErGSwdOaL/wyIt92MJoz6ogpwAjTe5TZNHF1hCR5PbQMyRnDCw04M5uTPNpYIBA==" /></item></channel></rss>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Debrief</title><link>https://raw.githubusercontent.com/hsnvrsln/debrief-releases/main/appcast.xml</link><description>Debrief for macOS</description><item><title>Debrief 0.1.3</title><sparkle:version>9</sparkle:version><sparkle:shortVersionString>0.1.3</sparkle:shortVersionString><sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion><enclosure url="https://github.com/hsnvrsln/debrief-releases/releases/download/v0.1.3-9/Debrief-0.1.3.dmg" length="153815610" type="application/octet-stream" sparkle:edSignature="av3e8T45hUwP9H8K5GYyQEYMxwbfYAAKHe2rWInbPtFGbBZTsRtaEVaWnGaUQWyWw2NBvuUbWT/JnQ8dD2PFAA==" /></item></channel></rss>
 <!-- sparkle-signatures:
-edSignature: So4gYUk6EfO/ATho1zp0xjx+B8Y200i3p/4f6CR1XQU+F/3SE5GBQA7JFAKlXUvVEXcuh88rtF+xJmnN4vITCg==
+edSignature: BE4oi87fQT26hdHm3lkHoVp2E5/4r2iIil3Hs1ZohjJjqQVPux8zkBkWumv/Sd64Sh8CMiPQlfixz89sRE0CCQ==
 length: 784
 -->
